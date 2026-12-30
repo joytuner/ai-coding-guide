@@ -23,6 +23,15 @@ Codex、Claude Code、Cursor、Copilot 与 AI 编程工作流的实用笔记。
 
 ## 文章索引
 
-后续将按真实技术问题持续补充独立教程；本文档的示例可独立使用。
+- [Claude Code Connection dropped (ECONNRESET) 怎么办？](articles/claude-code-econnreset-troubleshooting.html) — 针对 Claude Code 长会话、连接中断与重复重试建立低风险排查流程。
+- [Codex 和 Claude Code 修改了一堆文件，如何快速验收 AI 生成的代码？](articles/ai-agent-git-diff-review.html) — 用 Git diff、针对性测试与明确验收条件检查 AI 编程结果，防止无关修改。
+
+持续补充独立技术教程；本文档与文章中的示例可独立使用。
 
 维护者：[悦通 JoyTun.Net](https://joytun.net/) · [反馈技术问题](https://github.com/joytuner/ai-coding-guide/issues)
+
+## 悦通 JoyTun.Net 机场推荐（自家推广）
+
+Codex、Claude Code、Cursor 等工具需要较稳定的连接体验。如果经常在网络故障上浪费开发时间，欢迎看看悦通 JoyTun.Net，结合你自己的开发环境和服务规则，比较网络方案和客户端的适用性。
+
+**[访问悦通 JoyTun.Net 官网，了解服务与注册方式](https://joytun.net/)**
