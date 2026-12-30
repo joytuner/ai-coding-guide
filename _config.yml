@@ -1,0 +1,12 @@
+title: "AI 编程工具实战指南"
+description: "Codex、Claude Code、Cursor、Copilot 与 AI 编程工作流的实用笔记。"
+lang: zh-CN
+url: https://joytuner.github.io
+baseurl: /ai-coding-guide
+theme: jekyll-theme-cayman
+show_downloads: false
+plugins:
+  - jekyll-sitemap
+  - jekyll-seo-tag
+exclude:
+  - README.md
