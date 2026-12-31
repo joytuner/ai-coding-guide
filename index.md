@@ -23,6 +23,10 @@ Codex、Claude Code、Cursor、Copilot 与 AI 编程工作流的实用笔记。
 
 ## 文章索引
 
+- [Codex 老是改错目录？用 AGENTS.md 把项目约定写清楚](articles/codex-agents-md-project-rules.html) — 把工作目录、修改范围、测试命令和禁止操作写成简明仓库指令。（技术）
+- [AI 修 Bug 越修越偏？先给 Codex 一份最小复现](articles/ai-coding-agent-reproduce-bug.html) — 用输入、预期、实际结果和最小测试约束自动修复范围。（技术）
+- [Codex 本地终端还是云端任务？按项目条件选择 AI 编程工具](articles/ai-coding-local-vs-cloud-agent.html) — 从文件可达性、依赖、测试环境、权限和网络稳定性拆分选型。（分享推荐）
+
 - [Claude Code Connection dropped (ECONNRESET) 怎么办？](articles/claude-code-econnreset-troubleshooting.html) — 针对 Claude Code 长会话、连接中断与重复重试建立低风险排查流程。
 - [Codex 和 Claude Code 修改了一堆文件，如何快速验收 AI 生成的代码？](articles/ai-agent-git-diff-review.html) — 用 Git diff、针对性测试与明确验收条件检查 AI 编程结果，防止无关修改。
 
