@@ -17,6 +17,10 @@ Codex、Claude Code、Cursor、Copilot 与 AI 编程工作流的实用笔记。
 
 ## 文章索引
 
+- [Codex 和 Claude Code 同时改同个项目？用 Git worktree 隔离实验](articles/ai-coding-git-worktree-isolation.md) — 分别创建工作树和分支，避免不同 AI 任务互相覆盖文件。（技术）
+- [AI 写的回归测试通过了，就能合并吗？验证测试真的会失败](articles/ai-code-review-regression-tests.md) — 用受控反例判定测试是否真正覆盖目标 bug，而不只看绿色运行结果。（技术）
+- [AI 编程工具权限怎么选？只读、审批后执行、自动修改的区别](articles/ai-agent-permission-choice.md) — 按任务风险、代码敏感度与可回退条件设置权限。（分享推荐）
+
 - [Codex 老是改错目录？用 AGENTS.md 把项目约定写清楚](articles/codex-agents-md-project-rules.md) — 把工作目录、修改范围、测试命令和禁止操作写成简明仓库指令。（技术）
 - [AI 修 Bug 越修越偏？先给 Codex 一份最小复现](articles/ai-coding-agent-reproduce-bug.md) — 用输入、预期、实际结果和最小测试约束自动修复范围。（技术）
 - [Codex 本地终端还是云端任务？按项目条件选择 AI 编程工具](articles/ai-coding-local-vs-cloud-agent.md) — 从文件可达性、依赖、测试环境、权限和网络稳定性拆分选型。（分享推荐）
