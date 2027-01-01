@@ -23,4 +23,4 @@ last_modified_at: 2027-01-01
 ## 参考与延伸
 
 - [官方文档或技术标准](https://developers.openai.com/training/codex)
-- [Codex 和 Claude Code 同时改同个项目？用 Git worktree 隔离实验](https://joytuner.github.io/ai-coding-guide/articles/ai-coding-git-worktree-isolation.html)
+- [Codex 和 Claude Code 同时改同个项目？用 Git worktree 隔离实验](https://docs.joytun.net/ai-coding-guide/articles/ai-coding-git-worktree-isolation.html)

@@ -23,4 +23,4 @@ AI 修完 Bug 后一口气生成十几个测试，全绿看起来很安心。但
 ## 参考与延伸
 
 - [官方文档或技术标准](https://developers.openai.com/training/codex)
-- [AI 编程工具权限怎么选？只读、审批后执行、自动修改的区别](https://joytuner.github.io/ai-coding-guide/articles/ai-agent-permission-choice.html)
+- [AI 编程工具权限怎么选？只读、审批后执行、自动修改的区别](https://docs.joytun.net/ai-coding-guide/articles/ai-agent-permission-choice.html)

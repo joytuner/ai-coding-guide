@@ -32,4 +32,4 @@ git worktree list
 ## 参考与延伸
 
 - [官方文档或技术标准](https://git-scm.com/docs/git-worktree)
-- [AI 写的回归测试通过了，就能合并吗？验证测试真的会失败](https://joytuner.github.io/ai-coding-guide/articles/ai-code-review-regression-tests.html)
+- [AI 写的回归测试通过了，就能合并吗？验证测试真的会失败](https://docs.joytun.net/ai-coding-guide/articles/ai-code-review-regression-tests.html)
