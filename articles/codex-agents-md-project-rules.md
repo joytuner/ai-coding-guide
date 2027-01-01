@@ -3,6 +3,7 @@ layout: default
 title: "Codex 老是改错目录？用 AGENTS.md 把项目约定写清楚"
 description: "把工作目录、修改范围、测试命令和禁止操作写成简明仓库指令。"
 date: 2026-12-31
+last_modified_at: 2026-12-31
 ---
 
 # Codex 老是改错目录？用 AGENTS.md 把项目约定写清楚

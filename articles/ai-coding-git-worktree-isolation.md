@@ -3,6 +3,7 @@ layout: default
 title: "Codex 和 Claude Code 同时改同个项目？用 Git worktree 隔离实验"
 description: "分别创建工作树和分支，避免不同 AI 任务互相覆盖文件。"
 date: 2027-01-01
+last_modified_at: 2027-01-01
 ---
 
 # Codex 和 Claude Code 同时改同个项目？用 Git worktree 隔离实验

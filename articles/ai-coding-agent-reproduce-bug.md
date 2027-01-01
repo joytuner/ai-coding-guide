@@ -3,6 +3,7 @@ layout: default
 title: "AI 修 Bug 越修越偏？先给 Codex 一份最小复现"
 description: "用输入、预期、实际结果和最小测试约束自动修复范围。"
 date: 2026-12-31
+last_modified_at: 2026-12-31
 ---
 
 # AI 修 Bug 越修越偏？先给 Codex 一份最小复现

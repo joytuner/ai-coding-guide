@@ -2,6 +2,7 @@
 layout: default
 title: "AI 编程工具实战指南"
 description: "Codex、Claude Code、Cursor、Copilot 与 AI 编程工作流的实用笔记。"
+last_modified_at: 2027-01-01
 ---
 
 # AI 编程工具实战指南

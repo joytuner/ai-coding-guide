@@ -3,6 +3,7 @@ layout: default
 title: "Codex 和 Claude Code 修改了一堆文件，如何快速验收 AI 生成的代码？"
 description: "用 Git diff、针对性测试与明确验收条件检查 AI 编程结果，防止无关修改。"
 date: 2026-12-31
+last_modified_at: 2026-12-31
 ---
 
 # Codex 和 Claude Code 修改了一堆文件，如何快速验收 AI 生成的代码？

@@ -3,6 +3,7 @@ layout: default
 title: "Codex 本地终端还是云端任务？按项目条件选择 AI 编程工具"
 description: "从文件可达性、依赖、测试环境、权限和网络稳定性拆分选型。"
 date: 2026-12-31
+last_modified_at: 2026-12-31
 ---
 
 # Codex 本地终端还是云端任务？按项目条件选择 AI 编程工具

@@ -3,6 +3,7 @@ layout: default
 title: "Claude Code Connection dropped (ECONNRESET) 怎么办？"
 description: "针对 Claude Code 长会话、连接中断与重复重试建立低风险排查流程。"
 date: 2026-12-31
+last_modified_at: 2026-12-31
 ---
 
 # Claude Code Connection dropped (ECONNRESET) 怎么办？
