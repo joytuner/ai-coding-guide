@@ -2,7 +2,7 @@
 layout: default
 title: "AI 编程工具实战指南"
 description: "Codex、Claude Code、Cursor、Copilot 与 AI 编程工作流的实用笔记。"
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # AI 编程工具实战指南
@@ -23,6 +23,11 @@ Codex、Claude Code、Cursor、Copilot 与 AI 编程工作流的实用笔记。
 每个项目应该使用真实的构建命令，而不是统一套用 npm test。参考 [Codex 工作流指南](https://developers.openai.com/cookbook/examples/codex/workflow_review/readme)。
 
 ## 文章索引
+
+- [GitHub 网页能打开，Copilot Chat 却连接失败？测试两个 _ping 地址](articles/copilot-chat-ping-endpoint-network.html) — 按 GitHub 官方网络排错文档区分 Copilot 代码补全和 Chat 连接。（技术）
+- [AI 编程助手改动太多？用 git diff --stat 和分段审查](articles/ai-agent-large-diff-staged-review.html) — 先识别变更范围，再逐块审查并将可独立验证的修改分开。（技术）
+- [在远程 SSH 项目用 AI 编程：本地编辑器还是远端环境？](articles/ai-coding-remote-ssh-environment-choice.html) — 按代码位置、依赖和网络连接边界选择合适的 AI 编程工作方式。（分享推荐）
+- [为了 Codex 和 Claude Code 选机场，先用一个小开发任务验证](articles/ai-coding-network-test-before-subscribe.html) — 用同一正常任务、可复现指标评估 AI 开发网络服务，不承诺平台访问。（经验与推荐）
 
 - [Codex 和 Claude Code 同时改同个项目？用 Git worktree 隔离实验](articles/ai-coding-git-worktree-isolation.html) — 分别创建工作树和分支，避免不同 AI 任务互相覆盖文件。（技术）
 - [AI 写的回归测试通过了，就能合并吗？验证测试真的会失败](articles/ai-code-review-regression-tests.html) — 用受控反例判定测试是否真正覆盖目标 bug，而不只看绿色运行结果。（技术）
